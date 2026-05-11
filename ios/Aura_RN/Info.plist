@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Veira</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Veira requires access to your location to provide real-time tracking during your activities.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Veira requires access to your location to provide real-time tracking during your activities, even when the app is in the background.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Veira requires access to your photo library so you can choose a profile picture.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Veira requires camera access so you can take a profile picture.</string>
+	<key>RCTNewArchEnabled</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>InstrumentSans-Italic.ttf</string>
+		<string>InstrumentSans_SemiCondensed-BoldItalic.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Regular.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Medium.ttf</string>
+		<string>InstrumentSans_SemiCondensed-SemiBoldItalic.ttf</string>
+		<string>InstrumentSans_SemiCondensed-SemiBold.ttf</string>
+		<string>InstrumentSans_Condensed-Medium.ttf</string>
+		<string>InstrumentSans-MediumItalic.ttf</string>
+		<string>InstrumentSans-BoldItalic.ttf</string>
+		<string>InstrumentSans_SemiCondensed-MediumItalic.ttf</string>
+		<string>InstrumentSans-SemiBoldItalic.ttf</string>
+		<string>InstrumentSans_Condensed-Bold.ttf</string>
+		<string>InstrumentSans-Regular.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Italic.ttf</string>
+		<string>InstrumentSans_Condensed-SemiBoldItalic.ttf</string>
+		<string>InstrumentSans_Condensed-SemiBold.ttf</string>
+		<string>InstrumentSans_Condensed-BoldItalic.ttf</string>
+		<string>InstrumentSans_Condensed-Regular.ttf</string>
+		<string>InstrumentSans_SemiCondensed-Bold.ttf</string>
+		<string>InstrumentSans_Condensed-Italic.ttf</string>
+		<string>InstrumentSans_Condensed-MediumItalic.ttf</string>
+		<string>InstrumentSans-SemiBold.ttf</string>
+		<string>InstrumentSans-Medium.ttf</string>
+		<string>InstrumentSans-Bold.ttf</string>
+	</array>
+</dict>
+</plist>

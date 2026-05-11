@@ -1,0 +1,101 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-Bold.ttf",
+      "sha1": "eabdc215864862938cc33edbf8a2f434f80d349a"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-BoldItalic.ttf",
+      "sha1": "c5eff0d75bb005f673afeb794120a279cf0ccc09"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-Italic.ttf",
+      "sha1": "3e0f451bcbebc92323cfc8f9d24e59dbc6e459cd"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-Medium.ttf",
+      "sha1": "fb5979afcfa23b6a7aa9c8760620bde6bd7f5ecf"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-MediumItalic.ttf",
+      "sha1": "b097840fbdb31bf04f9c063865a367e29b1bb558"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-Regular.ttf",
+      "sha1": "15568fa06b275f4efe22e363882f72c2f073159b"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-SemiBold.ttf",
+      "sha1": "08021024d5a779c12f2678557c8a48cbede66f64"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_Condensed-SemiBoldItalic.ttf",
+      "sha1": "50121e9d4e74f8c517745f8801e2be1349a23162"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-Bold.ttf",
+      "sha1": "ac4dd93f8804ab687d2f00dcae61f3645cfa84a8"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-BoldItalic.ttf",
+      "sha1": "4d7447874ae87696d53f7a6772c6605525942f2d"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-Italic.ttf",
+      "sha1": "ab9c452e228a9bfe037542c4b66e3546392c48b8"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-Medium.ttf",
+      "sha1": "45dc5b75ffc4a4252a58b5104f1a081048ff660b"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-MediumItalic.ttf",
+      "sha1": "ffee8e6e217550d02fe9162024d536918a066509"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-Regular.ttf",
+      "sha1": "33f08bea50b4239c132e49edf6665ae8c45c7b4c"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-SemiBold.ttf",
+      "sha1": "ed6d86b3d10f6109145f45dca4793f43f7a94f5b"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans_SemiCondensed-SemiBoldItalic.ttf",
+      "sha1": "8a93524a3cd6c37f3d6985af46998d568b24eb3e"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-Bold.ttf",
+      "sha1": "79d2e1267477badeff623c3b69ade7aaffe14fff"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-BoldItalic.ttf",
+      "sha1": "8006e202a046b6fa136356837573994993b9adb0"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-Italic.ttf",
+      "sha1": "04289a87efe4a31dd8030ffee512b25619bee641"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-Medium.ttf",
+      "sha1": "312d5970140553bbb0cb5b6d44d8d1da9fe3e2d8"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-MediumItalic.ttf",
+      "sha1": "41cc6b4e05d05ca224b31553e4f8bc3608fb27ac"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-Regular.ttf",
+      "sha1": "b62434d9dfd9ee728ece7617579a3b18b7575dbb"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-SemiBold.ttf",
+      "sha1": "f7dbb3c713b9f2033d880980b9ca82faeaf4a8c4"
+    },
+    {
+      "path": "src/assets/fonts/InstrumentSans-SemiBoldItalic.ttf",
+      "sha1": "e6d912234e3424bae82f3e054b4ab34108337713"
+    }
+  ]
+}

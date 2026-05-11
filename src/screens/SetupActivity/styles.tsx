@@ -1,0 +1,247 @@
+import { StyleSheet, Platform } from 'react-native';
+import { horizontalScale, verticalScale, moderateScale } from '../../utils/responsive';
+
+export const styles = StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: '#fff8fa', // Assuming same background color, or #FFF9FA
+    },
+    headerContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        paddingHorizontal: horizontalScale(16),
+        height: verticalScale(60),
+        marginTop: verticalScale(10), // Safe area margin
+        marginBottom: verticalScale(10),
+    },
+    backButton: {
+        width: horizontalScale(48),
+        height: horizontalScale(48),
+        // backgroundColor: '#FFFFFF',
+        borderRadius: moderateScale(15),
+        alignItems: 'center',
+        justifyContent: 'center',
+        shadowColor: '#000',
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.05,
+        shadowRadius: 5,
+        elevation: 2,
+    },
+    backIcon: {
+        width: horizontalScale(48),
+        height: horizontalScale(48),
+        resizeMode: 'contain',
+    },
+    headerTitle: {
+        fontFamily: 'InstrumentSans-SemiBold',
+        fontSize: moderateScale(20),
+        color: '#1C1C1E',
+        marginLeft: horizontalScale(16),
+    },
+    contentScroll: {
+        paddingHorizontal: horizontalScale(16),
+        paddingBottom: verticalScale(120), // Bottom padding for tab bar space
+    },
+    sectionTitle: {
+        fontFamily: 'InstrumentSans-Medium',
+        fontSize: moderateScale(14),
+        color: '#1C1C1E',
+        marginBottom: verticalScale(12),
+        marginTop: verticalScale(20),
+    },
+    sectionTitleRow: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        marginBottom: verticalScale(12),
+        marginTop: verticalScale(20),
+    },
+    dropdownBtn: {
+        width: '100%',
+        height: verticalScale(52),
+        backgroundColor: '#FFFFFF',
+        borderWidth: 1,
+        borderColor: 'rgba(148, 163, 184, 0.2)',
+        borderRadius: moderateScale(12),
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        paddingHorizontal: horizontalScale(16),
+    },
+    dropdownText: {
+        fontFamily: 'InstrumentSans-Medium',
+        fontSize: moderateScale(14),
+        color: 'rgba(0, 0, 0, 0.3)',
+    },
+    chevronIcon: {
+        width: horizontalScale(18),
+        height: horizontalScale(18),
+        resizeMode: 'contain',
+    },
+    unlockAllBtn: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        backgroundColor: '#E170551A',
+        borderWidth: 1,
+        borderColor: '#E17055',
+        borderRadius: moderateScale(15),
+        paddingHorizontal: horizontalScale(10),
+        paddingVertical: verticalScale(6),
+    },
+    unlockAllText: {
+        fontFamily: 'InstrumentSans-Medium',
+        fontSize: moderateScale(12),
+        color: '#E17055',
+        marginLeft: horizontalScale(4),
+    },
+    crownIcon: {
+        width: horizontalScale(18),
+        height: horizontalScale(18),
+        resizeMode: 'contain',
+    },
+    durationsGrid: {
+        flexDirection: 'row',
+        flexWrap: 'wrap',
+        justifyContent: 'space-between',
+    },
+    durationItem: {
+        width: '48%',
+        height: verticalScale(52),
+        backgroundColor: '#FFFFFF',
+        borderWidth: 1,
+        borderColor: 'rgba(148, 163, 184, 0.2)',
+        borderRadius: moderateScale(12),
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        paddingHorizontal: horizontalScale(16),
+        marginBottom: verticalScale(12),
+    },
+    durationItemSelected: {
+        backgroundColor: 'rgba(246, 99, 144, 0.1)',
+        borderColor: '#F66390',
+    },
+    durationText: {
+        fontFamily: 'InstrumentSans-SemiBold',
+        fontSize: moderateScale(14),
+        color: '#1C1C1E',
+        opacity: 0.6,
+    },
+    durationTextSelected: {
+        color: '#F66390',
+        opacity: 1,
+    },
+    tickIcon: {
+        width: horizontalScale(24),
+        height: horizontalScale(24),
+        resizeMode: 'contain',
+    },
+    contactCard: {
+        width: '100%',
+        height: verticalScale(65),
+        backgroundColor: '#FFFFFF',
+        borderWidth: 1,
+        borderColor: 'rgba(148, 163, 184, 0.2)',
+        borderRadius: moderateScale(12),
+        flexDirection: 'row',
+        alignItems: 'center',
+        paddingHorizontal: horizontalScale(16),
+        marginBottom: verticalScale(12),
+    },
+    checkbox: {
+        width: horizontalScale(20),
+        height: horizontalScale(20),
+        backgroundColor: '#FFFFFF',
+        borderWidth: 1,
+        borderColor: 'rgba(148, 163, 184, 0.2)',
+        borderRadius: moderateScale(5),
+        marginRight: horizontalScale(16),
+        justifyContent: 'center',
+        alignItems: 'center',
+    },
+    checkboxChecked: {
+        backgroundColor: '#F66390',
+        borderColor: '#F66390',
+    },
+    checkImage: {
+        width: horizontalScale(12),
+        height: horizontalScale(12),
+        tintColor: '#FFFFFF',
+        resizeMode: 'contain',
+    },
+    contactInfo: {
+        flex: 1,
+    },
+    contactName: {
+        fontFamily: 'InstrumentSans-SemiBold',
+        fontSize: moderateScale(14),
+        color: '#1C1C1E',
+        textTransform: 'uppercase',
+    },
+    contactPhone: {
+        fontFamily: 'InstrumentSans-Regular',
+        fontSize: moderateScale(14),
+        color: '#475569',
+        marginTop: verticalScale(2),
+    },
+    startMessageContainer: {
+        width: '100%',
+        backgroundColor: '#FFFFFF',
+        borderWidth: 1,
+        borderColor: 'rgba(148, 163, 184, 0.2)',
+        borderRadius: moderateScale(12),
+        paddingHorizontal: horizontalScale(16),
+        paddingVertical: verticalScale(16),
+    },
+    messageRow: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent:"space-between"
+        // flexWrap: 'wrap',
+    },
+    messageText: {
+        fontFamily: 'InstrumentSans-Medium',
+        fontSize: moderateScale(14),
+        color: '#1C1C1E',
+    },
+    pillRun: {
+        backgroundColor: 'rgba(246, 99, 144, 0.1)',
+        borderRadius: moderateScale(5),
+        paddingHorizontal: horizontalScale(8),
+        paddingVertical: verticalScale(4),
+        marginHorizontal: horizontalScale(4),
+        // flexDirection:"row"
+    },
+    pillRunText: {
+        color: '#F66390',
+        fontFamily: 'InstrumentSans-Medium',
+        fontSize: moderateScale(14),
+    },
+    divider: {
+        width: '100%',
+        height: 1,
+        backgroundColor: 'rgba(148, 163, 184, 0.2)',
+        marginTop: verticalScale(16),
+        marginBottom: verticalScale(12),
+    },
+    warningText: {
+        fontFamily: 'InstrumentSans-Regular',
+        fontSize: moderateScale(12),
+        color: '#475569',
+        lineHeight: 18,
+    },
+    startActivityBtn: {
+        width: '100%',
+        height: verticalScale(56),
+        backgroundColor: '#F66390',
+        borderRadius: moderateScale(15),
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginTop: verticalScale(60), // pushed to bottom conceptually, but scroll allows space
+    },
+    startActivityBtnText: {
+        fontFamily: 'InstrumentSans-SemiBold',
+        fontSize: moderateScale(16),
+        color: '#FFFFFF',
+    }
+});

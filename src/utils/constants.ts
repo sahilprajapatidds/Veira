@@ -1,0 +1,1 @@
+export const FCM_TOKEN = 'clK7ccQkQR2uzzI6Lo5b2j:APA91bFrvSZ_Qs0yRma1K-K5V_NnlJJsEpK1ECIw1Fi_potJ32atlsg7Gylir0U0OC9xLueOQksFRcEJ-PqmKG69OQVscCD9v2AC0d_jRPIFfwNLaq8GIns';
