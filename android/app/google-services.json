@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "118002862347",
+    "firebase_url": "https://aura-zachk-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aura-zachk",
+    "storage_bucket": "aura-zachk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118002862347:android:8e94088d61ede9463eba0e",
+        "android_client_info": {
+          "package_name": "com.aura_rn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQsmln0_pzsbB7C1J9SJOA5q0VEdNU2dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
